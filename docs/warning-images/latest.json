@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-12T23:33:25.645616+00:00",
+  "generated_at": "2026-12-13T10:14:18.111539+00:00",
   "mode": "latest_fallback",
   "wfo": "LIX",
   "count": 1,
   "warnings": [
     {
-      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e3f5a4ec66f400889f8715478e01666a01e00d4d.001.1",
-      "event": "Special Weather Statement",
-      "headline": "Special Weather Statement issued December 6 at 3:51PM CST by NWS New Orleans LA",
-      "sent": "2026-12-06T15:51:00-06:00",
-      "effective": "2026-12-06T15:51:00-06:00",
-      "expires": "2026-12-06T16:15:00-06:00",
-      "areaDesc": "Northern Jackson; Southern Jackson",
-      "filename": "gov-alerts-urn-oid-2-49-0-1-840-0-e3f5a4ec66f400889f8715478e01666a01e00d4d-001-1.png",
-      "raw_url": "https://raw.githubusercontent.com/mefferso/spotter-warning-images/main/docs/warning-images/gov-alerts-urn-oid-2-49-0-1-840-0-e3f5a4ec66f400889f8715478e01666a01e00d4d-001-1.png",
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6bf723cc0f8ba6e2622f87886c3476489c10289a.001.1",
+      "event": "Severe Thunderstorm Warning",
+      "headline": "Severe Thunderstorm Warning issued December 12 at 9:25PM CST until December 12 at 10:00PM CST by NWS New Orleans LA",
+      "sent": "2026-12-12T21:25:00-06:00",
+      "effective": "2026-12-12T21:25:00-06:00",
+      "expires": "2026-12-12T22:00:00-06:00",
+      "areaDesc": "Plaquemines, LA",
+      "filename": "KLIX-SV-W-0185.png",
+      "raw_url": "https://raw.githubusercontent.com/mefferso/spotter-warning-images/main/docs/warning-images/KLIX-SV-W-0185.png",
       "latest_raw_url": "https://raw.githubusercontent.com/mefferso/spotter-warning-images/main/docs/warning-images/latest.png"
     }
   ]
