@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-13T10:14:18.111539+00:00",
-  "mode": "latest_fallback",
+  "generated_at": "2026-12-14T01:57:21.539897+00:00",
+  "mode": "active",
   "wfo": "LIX",
   "count": 1,
   "warnings": [
     {
-      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6bf723cc0f8ba6e2622f87886c3476489c10289a.001.1",
-      "event": "Severe Thunderstorm Warning",
-      "headline": "Severe Thunderstorm Warning issued December 12 at 9:25PM CST until December 12 at 10:00PM CST by NWS New Orleans LA",
-      "sent": "2026-12-12T21:25:00-06:00",
-      "effective": "2026-12-12T21:25:00-06:00",
-      "expires": "2026-12-12T22:00:00-06:00",
-      "areaDesc": "Plaquemines, LA",
-      "filename": "KLIX-SV-W-0185.png",
-      "raw_url": "https://raw.githubusercontent.com/mefferso/spotter-warning-images/main/docs/warning-images/KLIX-SV-W-0185.png",
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3f3222e60b80b8c3b8190bea2dc1537b918db02e.001.1",
+      "event": "Special Weather Statement",
+      "headline": "Special Weather Statement issued December 13 at 7:52PM CST by NWS New Orleans LA",
+      "sent": "2026-12-13T19:52:00-06:00",
+      "effective": "2026-12-13T19:52:00-06:00",
+      "expires": "2026-12-13T20:30:00-06:00",
+      "areaDesc": "Assumption; St. James; Upper Lafourche; Upper Terrebonne",
+      "filename": "gov-alerts-urn-oid-2-49-0-1-840-0-3f3222e60b80b8c3b8190bea2dc1537b918db02e-001-1.png",
+      "raw_url": "https://raw.githubusercontent.com/mefferso/spotter-warning-images/main/docs/warning-images/gov-alerts-urn-oid-2-49-0-1-840-0-3f3222e60b80b8c3b8190bea2dc1537b918db02e-001-1.png",
       "latest_raw_url": "https://raw.githubusercontent.com/mefferso/spotter-warning-images/main/docs/warning-images/latest.png"
     }
   ]
