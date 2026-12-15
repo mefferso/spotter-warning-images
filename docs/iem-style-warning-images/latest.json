@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-14T09:57:45.007005+00:00",
+  "generated_at": "2026-12-15T07:31:31.091008+00:00",
   "mode": "latest_fallback",
   "wfo": "LIX",
   "count": 1,
   "warnings": [
     {
-      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f40e40642212015337186e062546b8a68b60af4c.001.1",
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.943d654352f780e21bae4df9ac49e3274275323a.001.1",
       "event": "Special Weather Statement",
-      "headline": "Special Weather Statement issued December 13 at 9:01PM CST by NWS New Orleans LA",
-      "sent": "2026-12-13T21:01:00-06:00",
-      "effective": "2026-12-13T21:01:00-06:00",
-      "expires": "2026-12-13T21:30:00-06:00",
-      "areaDesc": "Assumption; Upper Lafourche; Upper Terrebonne; Lower Terrebonne",
-      "filename": "gov-alerts-urn-oid-2-49-0-1-840-0-f40e40642212015337186e062546b8a68b60af4c-001-1.png",
-      "raw_url": "https://raw.githubusercontent.com/mefferso/spotter-warning-images/main/docs/iem-style-warning-images/gov-alerts-urn-oid-2-49-0-1-840-0-f40e40642212015337186e062546b8a68b60af4c-001-1.png",
+      "headline": "Special Weather Statement issued December 14 at 12:26PM CST by NWS New Orleans LA",
+      "sent": "2026-12-14T12:26:00-06:00",
+      "effective": "2026-12-14T12:26:00-06:00",
+      "expires": "2026-12-14T12:45:00-06:00",
+      "areaDesc": "Northern Jackson; Southern Jackson",
+      "filename": "gov-alerts-urn-oid-2-49-0-1-840-0-943d654352f780e21bae4df9ac49e3274275323a-001-1.png",
+      "raw_url": "https://raw.githubusercontent.com/mefferso/spotter-warning-images/main/docs/iem-style-warning-images/gov-alerts-urn-oid-2-49-0-1-840-0-943d654352f780e21bae4df9ac49e3274275323a-001-1.png",
       "latest_raw_url": "https://raw.githubusercontent.com/mefferso/spotter-warning-images/main/docs/iem-style-warning-images/latest.png"
     }
   ]
