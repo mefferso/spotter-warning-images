@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-23T14:27:42.971053+00:00",
+  "generated_at": "2026-12-23T20:05:40.517773+00:00",
   "mode": "active",
   "wfo": "LIX",
   "count": 1,
   "warnings": [
     {
-      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.66600ef9bd8511d44dbbd99ba4f9935ff2d383d2.001.1",
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f9a9cb87c68cadd986d3f44686027eb22db31a26.001.1",
       "event": "Special Weather Statement",
-      "headline": "Special Weather Statement issued December 23 at 8:11AM CST by NWS New Orleans LA",
-      "sent": "2026-12-23T08:11:00-06:00",
-      "effective": "2026-12-23T08:11:00-06:00",
-      "expires": "2026-12-23T09:00:00-06:00",
-      "areaDesc": "East Feliciana; St. Helena; Washington; West Baton Rouge; East Baton Rouge; Northern Tangipahoa; Northern St. Tammany; Central Tangipahoa; Lower Tangipahoa; Northern Livingston; Southern Livingston; Pike; Walthall",
-      "filename": "gov-alerts-urn-oid-2-49-0-1-840-0-66600ef9bd8511d44dbbd99ba4f9935ff2d383d2-001-1.png",
-      "raw_url": "https://raw.githubusercontent.com/mefferso/spotter-warning-images/main/docs/warning-images/gov-alerts-urn-oid-2-49-0-1-840-0-66600ef9bd8511d44dbbd99ba4f9935ff2d383d2-001-1.png",
+      "headline": "Special Weather Statement issued December 23 at 1:56PM CST by NWS New Orleans LA",
+      "sent": "2026-12-23T13:56:00-06:00",
+      "effective": "2026-12-23T13:56:00-06:00",
+      "expires": "2026-12-23T14:30:00-06:00",
+      "areaDesc": "Southern Jackson",
+      "filename": "gov-alerts-urn-oid-2-49-0-1-840-0-f9a9cb87c68cadd986d3f44686027eb22db31a26-001-1.png",
+      "raw_url": "https://raw.githubusercontent.com/mefferso/spotter-warning-images/main/docs/warning-images/gov-alerts-urn-oid-2-49-0-1-840-0-f9a9cb87c68cadd986d3f44686027eb22db31a26-001-1.png",
       "latest_raw_url": "https://raw.githubusercontent.com/mefferso/spotter-warning-images/main/docs/warning-images/latest.png"
     }
   ]
